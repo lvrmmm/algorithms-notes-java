@@ -54,3 +54,15 @@ https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Arrays.ht
 4. При затруднении изучить конкретный недостающий приём.
 5. После решения сформулировать инвариант и оценить сложность.
 6. Повторить задачу через несколько дней без просмотра решения.
+
+## Глава 4. Стеки и очереди
+
+- [Princeton — Stacks and Queues](https://introcs.cs.princeton.edu/java/43stack/) — операции, примеры Java и применение.
+- [Princeton — Priority Queues](https://algs4.cs.princeton.edu/24pq/) — для нашей главы раздел Elementary implementations: упорядоченный и неупорядоченный массивы; кучи — следующий отдельный этап.
+- [VisuAlgo — Stack, Queue, Deque](https://visualgo.net/en/list) — визуальное выполнение операций; представления на связных структурах не заменяют практику кольцевых индексов.
+- [Runestone — Infix, Prefix and Postfix](https://runestone.academy/ns/books/published/pythonds/BasicDS/InfixPrefixandPostfixExpressions.html) — преобразования выражений; примеры на Python, идеи применимы к Java.
+- [Java Deque](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Deque.html), [ArrayDeque](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ArrayDeque.html), [PriorityQueue](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/PriorityQueue.html) — контракты и свойства библиотечных реализаций.
+- [StringBuilder.repeat, Java 21](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/StringBuilder.html#repeat(java.lang.CharSequence,int)) — метод, использованный в альтернативном решении 394; основной вариант использует append.
+- [Учебный материал ЮУрГУ](https://lib.susu.ru/ftd?base=SUSU_METHOD&dtype=F&etype=.pdf&key=000304283) — терминология приоритетного включения и исключения.
+
+[Итоговый конспект главы 4](04-stacks-and-queues/README.md) · [Задачи со ссылками на оригинальные условия](04-stacks-and-queues/problems/README.md).

@@ -27,6 +27,18 @@
 - [Поиск границ](03-binary-search/binary-search-boundaries.md)
 - [Практические задачи](03-binary-search/problems/README.md)
 
+### 4. Стеки и очереди
+
+- [Теория и навигация по главе](04-stacks-and-queues/README.md)
+- [Стек на массиве](04-stacks-and-queues/array-stack.md)
+- [Кольцевая очередь](04-stacks-and-queues/circular-queue.md) и [вариант без счётчика](04-stacks-and-queues/circular-queue-spare-slot.md)
+- [Дек на кольцевом массиве](04-stacks-and-queues/circular-deque.md)
+- [Приоритетное включение](04-stacks-and-queues/ordered-priority-queue.md) и [приоритетное исключение](04-stacks-and-queues/unordered-priority-queue.md)
+- [Нотации выражений](04-stacks-and-queues/expressions.md)
+- [Монотонные структуры](04-stacks-and-queues/monotonic-structures.md) и [скользящее окно](04-stacks-and-queues/sliding-window.md)
+- [28 практических задач](04-stacks-and-queues/problems/README.md)
+- [Ошибки и выводы](04-stacks-and-queues/mistakes.md)
+
 ### Дополнительные задачи
 
 - [Максимальная серия одинаковых элементов](additional-problems/max-consecutive-number.md)
