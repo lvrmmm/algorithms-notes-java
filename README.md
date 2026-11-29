@@ -39,6 +39,18 @@
 - [28 практических задач](04-stacks-and-queues/problems/README.md)
 - [Ошибки и выводы](04-stacks-and-queues/mistakes.md)
 
+### 5. Связанные списки
+
+- [Теория и маршрут главы](05-linked-lists/README.md)
+- [Односвязный список](05-linked-lists/singly-linked-list.md)
+- [Список с хвостом, очередь и стек](05-linked-lists/first-last-and-queue.md)
+- [Сортированный список и приоритетная очередь](05-linked-lists/sorted-list.md)
+- [Двусвязный список и дек](05-linked-lists/doubly-linked-list.md)
+- [Итераторы и Java LinkedList](05-linked-lists/iterators-and-java.md)
+- [Циклические списки и задача Иосифа Флавия](05-linked-lists/circular-list.md)
+- [Задачи LeetCode](05-linked-lists/problems/README.md)
+- [Ошибки и выводы](05-linked-lists/mistakes.md)
+
 ### Дополнительные задачи
 
 - [Максимальная серия одинаковых элементов](additional-problems/max-consecutive-number.md)
