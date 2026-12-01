@@ -51,6 +51,14 @@
 - [Задачи LeetCode](05-linked-lists/problems/README.md)
 - [Ошибки и выводы](05-linked-lists/mistakes.md)
 
+### 6. Рекурсия
+
+- [Теория и маршрут главы](06-recursion/README.md)
+- [Базовый случай и стек вызовов](06-recursion/recursion-basics.md)
+- [Анаграммы](06-recursion/anagrams.md), [бинарный поиск](06-recursion/recursive-binary-search.md), [Ханойские башни](06-recursion/hanoi.md)
+- [Сортировка слиянием](06-recursion/merge-sort.md) и [явный стек](06-recursion/explicit-stack.md)
+- [10 разобранных задач](06-recursion/problems/README.md)
+
 ### Дополнительные задачи
 
 - [Максимальная серия одинаковых элементов](additional-problems/max-consecutive-number.md)

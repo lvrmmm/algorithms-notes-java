@@ -66,3 +66,13 @@ https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Arrays.ht
 - [Учебный материал ЮУрГУ](https://lib.susu.ru/ftd?base=SUSU_METHOD&dtype=F&etype=.pdf&key=000304283) — терминология приоритетного включения и исключения.
 
 [Итоговый конспект главы 4](04-stacks-and-queues/README.md) · [Задачи со ссылками на оригинальные условия](04-stacks-and-queues/problems/README.md).
+
+## Глава 6. Рекурсия
+
+- [Pearson — оглавление книги Лафоре](https://www.pearson.com/en-us/subject-catalog/p/Lafore-Data-Structures-and-Algorithms-in-Java-2nd-Edition/P200000000389/9780134847993) и [подробное оглавление](https://openlibrary.org/books/OL3573553M/Data_structures_algorithms_in_Java) — порядок тем шестой главы.
+- [Princeton — Recursion](https://introcs.cs.princeton.edu/java/23recursion/) — примеры рекурсивных методов на Java, включая Ханойские башни.
+- [Princeton — Mergesort](https://algs4.cs.princeton.edu/22mergesort/) и [Merge.java](https://algs4.cs.princeton.edu/22mergesort/Merge.java.html) — слияние, анализ сложности, устойчивость и Java-код.
+- [VisuAlgo — Sorting](https://visualgo.net/en/sorting) — пошаговая визуализация деления и слияния.
+- [Oracle — StackOverflowError](https://docs.oracle.com/en/java/javase/26/docs/api/java.base/java/lang/StackOverflowError.html) — справка об ошибке при слишком глубокой рекурсии.
+
+[Теория и задачи главы 6](06-recursion/README.md).
