@@ -59,6 +59,16 @@
 - [Сортировка слиянием](06-recursion/merge-sort.md) и [явный стек](06-recursion/explicit-stack.md)
 - [10 разобранных задач](06-recursion/problems/README.md)
 
+### 7. Нетривиальные сортировки
+
+- [Теория и маршрут главы](07-advanced-sorting/README.md)
+- [Сортировка Шелла](07-advanced-sorting/shell-sort.md)
+- [Разбиение массива](07-advanced-sorting/partition.md)
+- [Быстрая сортировка](07-advanced-sorting/quick-sort.md)
+- [Quickselect и задачи на выбор](07-advanced-sorting/quickselect.md)
+- [5 разобранных задач](07-advanced-sorting/problems/README.md)
+- [Ошибки и выводы](07-advanced-sorting/mistakes.md)
+
 ### Дополнительные задачи
 
 - [Максимальная серия одинаковых элементов](additional-problems/max-consecutive-number.md)

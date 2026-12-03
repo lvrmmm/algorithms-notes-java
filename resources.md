@@ -76,3 +76,11 @@ https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Arrays.ht
 - [Oracle — StackOverflowError](https://docs.oracle.com/en/java/javase/26/docs/api/java.base/java/lang/StackOverflowError.html) — справка об ошибке при слишком глубокой рекурсии.
 
 [Теория и задачи главы 6](06-recursion/README.md).
+
+## Глава 7. Нетривиальные сортировки
+
+- [Princeton — Elementary Sorts](https://algs4.cs.princeton.edu/21elementary/) и [Shell.java](https://algs4.cs.princeton.edu/code/edu/princeton/cs/algs4/Shell.java.html) — h-отсортированность, промежутки Кнута, реализация на Java и анализ сортировки Шелла.
+- [Princeton — Quicksort](https://algs4.cs.princeton.edu/23quicksort/) и [Quick.java](https://algs4.cs.princeton.edu/code/edu/princeton/cs/algs4/Quick.java.html) — инвариант разбиения, быстрые сортировка и выбор, трёхсторонний вариант для повторов. В библиотечном коде опора перемешивается; в личной реализации главы используется первый элемент без перемешивания.
+- [VisuAlgo — Sorting](https://visualgo.net/en/sorting) — пошаговая визуализация перестановок и движения границ.
+
+[Теория и задачи главы 7](07-advanced-sorting/README.md).
